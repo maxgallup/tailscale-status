@@ -1,4 +1,5 @@
 # Gnome Extension: tailscale-status
+
 **This extension is in no way affiliated with Tailscale Inc.**
 
 Easily manage your tailnets from a GUI gnome extension.
